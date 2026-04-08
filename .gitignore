@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+dist/
+# 誤在 src 產生的編譯檔（正式輸出在 dist/；原始碼為 .ts）
+src/**/*.js
+coverage/
+.nyc_output/
+*.tsbuildinfo
+*.log
+.DS_Store

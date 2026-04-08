@@ -1,0 +1,2 @@
+-- 資料表改由 Prisma Migrate 建立。
+-- 啟動資料庫後在專案根目錄執行：npx prisma migrate deploy
